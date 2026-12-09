@@ -1,275 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Vignesh Portfolio</title>
-        <link rel="stylesheet" href="pstyle.css" />
-        <link rel="stylesheet" href="mediaqueries.css" />
-        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vignesh R — Computer Science Engineer, developer, and technology enthusiast." />
+  <title>Vignesh R | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="pstyle.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
 <body>
-    <nav id="desktop-nav">
-        <div class="logo">Portfolio.</div>
-        <div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#internship">Internship</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contacts</a></li>
-                <li><a href="#skills_certificates">Skill & Certificates</a></li> 
-            </ul>
-        </div>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#profile">Vignesh <span>R.Portfolio</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        <i class="bx bx-menu"></i>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#internship">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills_certificates">Skills</a></li>
+      </ul>
     </nav>
-    <nav id="home-nav">
-        <div class="logo">Portfolio.</div>
-        <div class="home-menu">
-            <div class="home-icon" onclick="toggleMenu()">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-        <div class="menu-links" >
-            <li><a href="#about" onclick="toggleMenu()">About</a></li>
-            <li><a href="#internship" onclick="toggleMenu()">Internship</a></li>
-            <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-            <li><a href="#contact" onclick="toggleMenu()">Contacts</a></li>
-            <li><a href="#skills_certificates" onclick="toggleMenu()">Skill & Certificates</a></li>
-        </div>
-    </div>
-    </nav>
+  </header>
 
-    <section id="profile">
-      <div class="section-container1">
-        <img src="./images/Profile.jpg.jpg" alt="Vignesh profile picture" />
+  <main>
+    <section id="profile" class="hero section container">
+      <div class="hero-image-wrap">
+        <div class="image-glow"></div>
+        <img src="./images/Profile.jpg.jpg" alt="Portrait of Vignesh" class="hero-image" />
       </div>
-      <div class="section-text">
-        <p class="section-p1">Hi, I'm</p>
-        <h1 class="title">Vignesh</h1>
-        <p class="section-p2">Student</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./images/Vigneshresume_update.pdf.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='#contact'">
-            Contact Info
-          </button>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> Hello, I'm</p>
+        <h1>Vignesh <span>R.</span></h1>
+        <h2>Computer Science Engineer</h2>
+        <p class="hero-description">
+          I combine technology, creativity, and analytical thinking to build practical,
+          user-focused digital solutions. I’m passionate about software development,
+          data analytics, and continuous learning.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Let's Connect <i class="bx bx-right-arrow-alt"></i></a>
         </div>
-        <div id="social-container">
-          <img
-            src="./images/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/vignesh-r-97549a24a'"
-          />
-          <img
-            src="./images/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/Buddyvicky'"
-          />
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/vignesh-r-97549a24a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/Buddyvicky" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github"></i></a>
         </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">A little about me</p>
+        <h2>About <span>Me</span></h2>
+        <p>Curious by nature. Driven by technology. Focused on meaningful solutions.</p>
+      </div>
+      <div class="about-grid">
+        <article class="info-card">
+          <div class="card-icon"><i class="bx bxs-graduation"></i></div>
+          <h3>Education</h3>
+          <p class="card-highlight">B.E. Computer Science and Engineering</p>
+          <p>Anjalai Ammal Mahalingam Engineering College</p>
+        </article>
+        <article class="info-card about-copy">
+          <div class="card-icon"><i class="bx bx-code-alt"></i></div>
+          <h3>What I Do</h3>
+          <p>With a foundation in Computer Science and experience in email marketing and web development, I enjoy blending technical skills with data-driven thinking to solve business challenges and create engaging digital experiences.</p>
+        </article>
       </div>
     </section>
 
-    <section id="about">
-      <p class="section-p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="experience-details-container">
-        <!-- <div class="section-container1">
-          <img
-          src="#"
-          alt="Profile picture"
-          class="about-pic"/>
-        </div> -->
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-              src="./images/internship.png"
-              alt="internship icon"
-              class="icon"/>
-          <h3>Education</</h3>
-          <p>UG<br />B.E Computer Science Engineering</p>
-        </div>
-<!--         <div class="details-container">
-          <img
-            src="./images/education.png"
-            alt="Education icon"
-            class="icon"
-          />
-          <h3><h3>
-          <p></p>
-        </div>
-        </div>
+    <section id="internship" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">Professional journey</p>
+        <h2>Internship & <span>Experience</span></h2>
+        <p>Learning through hands-on projects and collaboration.</p>
       </div>
-      <div class="text-container">
-        <p>
-        
-        </p>
-      </div> -->
-    </div>
-  </div>
-  <img
-  src="./images/arrow.png"
-  alt="Arrow icon"
-  class="icon arrow"
-  onclick="location.href='#internship'"/>
-</section>
-
-<section id="internship">
-  <p class="section-p1">Explore My</p>
-  <h1 class="title">Internship</h1>
-  <div class="experience-details-container">
-    <div class="about-containers">
-      <div class="details-container">
-        <h2 class="experience-sub-title">Web Development</h2>
-        <div class="article-container">
-          <article>
-            <img
-              src="./images/checkmark.png"
-              alt="Experience icon"
-              class="icon"
-            />
+      <article class="timeline-card">
+        <div class="timeline-marker"><i class="bx bx-briefcase"></i></div>
+        <div class="timeline-content">
+          <div class="timeline-top">
             <div>
-              <h3>Logritha Technologies</h3>
-              <p>2 Month</p>
+              <h3>Web Development Intern</h3>
+              <p class="company">Logritha Technologies</p>
             </div>
-          </article>
+            <span class="date-chip">2 Months</span>
+          </div>
+          <p>Worked on responsive web interfaces and gained practical exposure to web development, debugging, testing, and application improvements.</p>
+          <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Web Development</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">Things I've worked on</p>
+        <h2>Featured <span>Projects</span></h2>
+        <p>Exploring ideas and turning them into working solutions.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-visual scheme-visual"><i class="bx bx-chat"></i><span>AI · NLP · Flask</span></div>
+          <div class="project-body">
+            <h3>Government Schemes Chatbot</h3>
+            <p>An ML-powered chatbot designed to help users explore Tamil Nadu government schemes, eligibility, benefits, required documents, and application procedures.</p>
+            <div class="tag-list"><span>Python</span><span>TensorFlow</span><span>NLP</span><span>Flask</span></div>
+            <a class="text-link" href="https://github.com/Buddyvicky" target="_blank" rel="noopener">View repository <i class="bx bx-link-external"></i></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual portfolio-visual"><i class="bx bx-laptop"></i><span>UI · Responsive</span></div>
+          <div class="project-body">
+            <h3>Personal Portfolio</h3>
+            <p>A responsive portfolio website showcasing my background, technical skills, internship experience, and projects.</p>
+            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a class="text-link" href="https://github.com/Buddyvicky" target="_blank" rel="noopener">View repository <i class="bx bx-link-external"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="center-action"><a class="btn btn-outline" href="https://github.com/Buddyvicky" target="_blank" rel="noopener">Explore GitHub <i class="bx bxl-github"></i></a></div>
+    </section>
+
+    <section id="skills_certificates" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">My toolkit</p>
+        <h2>Skills & <span>Certificates</span></h2>
+        <p>Technologies and learning experiences that shape my work.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="info-card">
+          <div class="card-icon"><i class="bx bx-terminal"></i></div>
+          <h3>Programming</h3>
+          <div class="skill-list"><span>Python</span><span>Java</span><span>C</span><span>C++</span></div>
+        </article>
+        <article class="info-card">
+          <div class="card-icon"><i class="bx bx-bar-chart-alt-2"></i></div>
+          <h3>Data & Web</h3>
+          <div class="skill-list"><span>Data Analytics</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span></div>
+        </article>
+        <article class="info-card">
+          <div class="card-icon"><i class="bx bx-certification"></i></div>
+          <h3>Certificates</h3>
+          <ul class="certificate-list">
+            <li><i class="bx bx-check-circle"></i> Data Analytics using Python</li>
+            <li><i class="bx bx-check-circle"></i> Data Structures and Algorithms using Java</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact-panel">
+        <div class="section-heading">
+          <p class="eyebrow">Have a project or opportunity?</p>
+          <h2>Let's <span>Connect</span></h2>
+          <p>I’m open to conversations, collaborations, and new opportunities.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:vickyvignesh892521@gmail.com"><i class="bx bx-envelope"></i><span>vickyvignesh892521@gmail.com</span></a>
+          <a href="https://www.linkedin.com/in/vignesh-r-97549a24a" target="_blank" rel="noopener"><i class="bx bxl-linkedin"></i><span>Connect on LinkedIn</span></a>
         </div>
       </div>
-    </div>
-  </div>
-  <img
-    src="./images/arrow.png"
-    alt="Arrow icon"
-    class="icon arrow"
-    onclick="location.href='#projects'"
-  />
-</section>
+    </section>
+  </main>
 
-<section id="projects">
-  <p class="section-p1">Browse My Recent</p>
-  <h1 class="title">Projects</h1>
-  <div class="experience-details-container">
-    <div class="about-containers">
-      <div class="details-container color-container">
-        <div class="article-container">
-          
-        </div>
-        <h2 class="experience-sub-title project-title">Project Repository</h2>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="location.href='https://github.com/Buddyvicky'"
-          >
-            Github
-          </button>
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="location.href='https://github.com/Buddyvicky'"
-          >
-            Live Demo
-          </button>
-        </div>
-      </div>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#profile">Vignesh <span>R.Porfolio</span></a>
+      <p>Designed & built with care by Vignesh R.</p>
+      <p>© <span id="year">2026</span> All Rights Reserved.</p>
     </div>
-  </div>
-  <img
-    src="./images/arrow.png"
-    alt="Arrow icon"
-    class="icon arrow"
-    onclick="location.href='#contact'"
-  />
-</section>
-
-<section id="contact">
-  <p class="section-p1">Get in Touch</p>
-  <h1 class="title">Contact Me</h1>
-  <div class="contact-info-upper-container">
-    <div class="contact-info-container">
-      <img
-        src="./images/email.png"
-        alt="Email icon"
-        class="icon contact-icon email-icon"
-      />
-      <p><a href="mailto:vickyvignesh892521@gmail.com">vickyvignesh892521@gmail.com</a></p>
-    </div>
-    <div class="contact-info-container">
-      <img
-        src="https://png.pngtree.com/png-vector/20230213/ourmid/pngtree-circle-phone-call-icon-in-black-color-png-image_6596895.png"
-        alt="Email icon"
-        class="icon contact-icon email-icon"
-      />
-      <p>8925210833</p>
-    </div>
-    <div class="contact-info-container">
-      <img
-        src="./images/linkedin.png"
-        alt="LinkedIn icon"
-        class="icon contact-icon"
-      />
-      <p><a href="https://www.linkedin.com/in/vignesh-r-97549a24a">LinkedIn</a></p>
-    </div>
-  </div>
-  <img
-    src="./images/arrow.png"
-    alt="Arrow icon"
-    class="icon arrow"
-    onclick="location.href='#skills_certificates'"
-  />
-</section>
-
-
-<section id="skills_certificates">
-  <p class="section-p1">Explore My knowledge</p>
-  <h1 class="title">Skill & Certificates</h1>
-  <div class="experience-details-container">
-    <div class="about-details-container">
-      <div class="about-containers">
-        <div class="details-container">
-          <img
-          src="./images/skill.png"
-          alt="Skills icon"
-          class="icon"/>
-      <h3>Programming Skills</h3>
-      <p>Python. Java. C/C++.</p>
-    </div>
-    <div class="details-container">
-      <img
-        src="./images/experience.png"
-        alt="Certificates icon"
-        class="icon"
-      />
-      <h3> Certificates</h3>
-      <p>Data Analytics using python,</p>
-      <p>Data structure and Algorithm using java</p>
-      </div>
-      <p></p>
-    </div>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-<footer>
-  <nav>
-    <div class="nav-links-container">
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#internship">Internship</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contacts</a></li>
-        <li><a href="#skills_certificates">Skill & Certificates</a></li>
-      </ul>
-    </div>
-  </nav>
-  <p>Copyright &#169; 2025 Vignesh . All Rights Reserved.</p>
-</footer>
-<script src="pscript.js"></script>
+  </footer>
+  <script src="pscript.js"></script>
 </body>
 </html>
